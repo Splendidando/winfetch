@@ -1,7 +1,7 @@
 [project]
 name = "winfetch"
 version = "0.1.0"
-description = "A fast, lightweight system information tool for Windows written in Python."
+description = "A fast, lightweight system information CLI tool for Windows written in Python."
 readme = "README.md"
 license = { text = "MIT" }
 authors = [
